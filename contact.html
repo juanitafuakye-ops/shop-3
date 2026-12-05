@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Elite Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo"><span class="logo-icon">&#128717;</span> Elite Shop</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="cart.html">Cart &#128722; (<span id="cart-count">0</span>)</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class=active>Contact Us</a>
+        </nav>
+    </header>
+    <section class="page-banner">
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you</p>
+    </section>
+    <section class="section contact-layout">
+        <div class="cart-box">
+            <h2>Get in Touch</h2>
+            <p class="info">&#128231; <strong>Email:</strong> eliteshoppingcentre@yahoo.co.uk</p>
+            <p class="info">&#128222; <strong>Phone:</strong> +233 55 918 7124</p>
+            <p class="info">&#128241; <strong>WhatsApp:</strong> +233 53 566 5460</p>
+            <p class="info">&#128205; <strong>Address:</strong> Accra, Ghana</p>
+            <p class="info">&#128339; <strong>Hours:</strong> Mon–Sat, 8am – 8pm</p>
+        </div>
+        <div class="cart-box">
+            <h2>Send us a Message</h2>
+            <form id="contact-form" novalidate>
+                <label>Your Name<input type="text" id="m-name"></label>
+                <label>Email<input type="email" id="m-email"></label>
+                <label>Phone (optional)<input type="tel" id="m-phone"></label>
+                <label>Message<textarea id="m-msg" rows="4"></textarea></label>
+                <p class="error" id="m-error"></p>
+                <button type="submit" class="btn btn-full">Send Message</button>
+            </form>
+            <div id="m-success" class="success hidden">Thank you! Your message has been sent. We will reply soon.</div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="perks">
+            <div class="perk"><span>&#128666;</span>
+                <p>Free Shipping<br>Across Ghana</p>
+            </div>
+            <div class="perk"><span>&#128737;</span>
+                <p>Secure Payments</p>
+            </div>
+            <div class="perk"><span>&#127911;</span>
+                <p>24/7 Support</p>
+            </div>
+        </div>
+        <p class="copy">&copy; <span id="year">2026</span> Elite Shop. All rights reserved.</p>
+    </footer>
+    <div id="toast" class="toast"></div>
+    <script src="js/product.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+
+</html>

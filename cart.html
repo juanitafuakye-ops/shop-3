@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart & Checkout | Elite Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo"><span class="logo-icon">&#128717;</span> Elite Shop</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="cart.html" class=active>Cart &#128722; (<span id="cart-count">0</span>)</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+    <section class="page-banner">
+        <h1>Your Cart</h1>
+        <p>Review your items and check out</p>
+    </section>
+    <section class="section cart-layout">
+        <div class="cart-box">
+            <h2>Items in your cart</h2>
+            <div id="cart-items"></div>
+        </div>
+        <aside class="cart-box">
+            <h2>Order Summary</h2>
+            <div class="sum-row"><span>Subtotal</span><span id="sum-sub">GH₵0</span></div>
+            <div class="sum-row"><span>Delivery</span><span id="sum-ship">FREE</span></div>
+            <div class="sum-row total"><span>Total</span><span id="sum-total">GH₵0</span></div>
+            <h2 class="mt">Delivery Details</h2>
+            <form id="checkout-form" novalidate>
+                <label>Full Name<input type="text" id="c-name" placeholder="e.g. Ama Mensah"></label>
+                <label>Phone Number<input type="tel" id="c-phone" placeholder="e.g. 024 000 0000"></label>
+                <label>Email<input type="email" id="c-email" placeholder="you@example.com"></label>
+                <label>Delivery Address<textarea id="c-address" rows="2"
+                        placeholder="House no., street, landmark"></textarea></label>
+                <label>Region
+                    <select id="c-region">
+                        <option value="">Select region</option>
+                        <option>Greater Accra</option>
+                        <option>Ashanti</option>
+                        <option>Western</option>
+                        <option>Central</option>
+                        <option>Eastern</option>
+                        <option>Volta</option>
+                        <option>Northern</option>
+                        <option>Bono</option>
+                        <option>Upper East</option>
+                        <option>Upper West</option>
+                    </select>
+                </label>
+                <label>Payment Method
+                    <select id="c-pay">
+                        <option value="momo">Mobile Money (MTN / Vodafone / AirtelTigo)</option>
+                        <option value="card">Debit / Credit Card</option>
+                        <option value="cod">Pay on Delivery</option>
+                    </select>
+                </label>
+                <p class="error" id="form-error"></p>
+                <button type="submit" class="btn btn-full">Place Order</button>
+            </form>
+            <div id="order-success" class="success hidden"></div>
+        </aside>
+    </section>
+    <footer class="footer">
+        <div class="perks">
+            <div class="perk"><span>&#128666;</span>
+                <p>Free Shipping<br>Across Ghana</p>
+            </div>
+            <div class="perk"><span>&#128737;</span>
+                <p>Secure Payments</p>
+            </div>
+            <div class="perk"><span>&#127911;</span>
+                <p>24/7 Support</p>
+            </div>
+        </div>
+        <p class="copy">&copy; <span id="year">2026</span> Elite Shop. All rights reserved.</p>
+    </footer>
+    <div id="toast" class="toast"></div>
+    <script src="js/product.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+
+</html>

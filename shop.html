@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Elite Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo"><span class="logo-icon">&#128717;</span> Elite Shop</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html" class=active>Shop</a>
+            <a href="cart.html">Cart &#128722; (<span id="cart-count">0</span>)</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+    <section class="page-banner">
+        <h1>Shop</h1>
+        <p>Browse by category</p>
+    </section>
+    <div class="cat-nav" id="cat-nav"></div>
+    <section class="section" id="shop-sections"></section>
+    <footer class="footer">
+        <div class="perks">
+            <div class="perk"><span>&#128666;</span>
+                <p>Free Shipping<br>Across Ghana</p>
+            </div>
+            <div class="perk"><span>&#128737;</span>
+                <p>Secure Payments</p>
+            </div>
+            <div class="perk"><span>&#127911;</span>
+                <p>24/7 Support</p>
+            </div>
+        </div>
+        <p class="copy">&copy; <span id="year">2026</span> Elite Shop. All rights reserved.</p>
+    </footer>
+    <div id="toast" class="toast"></div>
+    <script src="js/product.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+
+</html>
